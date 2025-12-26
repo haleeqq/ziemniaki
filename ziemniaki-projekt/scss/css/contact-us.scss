@@ -1,0 +1,65 @@
+@use "../abstract/abstract" as *;
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: $bg-color;
+  background-image: $bg-image-url;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: $text-color;
+}
+
+.main-header {
+  background-color: rgba(0, 0, 0, 0.85); 
+  padding: 15px 30px; 
+  border-bottom: 3px solid $accent-color;
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.nav-links { display: flex; gap: 30px; }
+.nav-links a { 
+    color: white; text-decoration: none; font-weight: bold; letter-spacing: 1px; padding: 5px;
+    &:hover { color: $accent-color; }
+}
+.user-actions {
+    display: flex; gap: 15px;
+    .btn { text-decoration: none; padding: 8px 15px; font-size: 0.9em; font-weight: bold; border-radius: 4px; }
+    .register { background-color: $accent-color; color: $dark-text; border: 1px solid $accent-color; }
+    .login { background-color: transparent; color: $accent-color; border: 1px solid $accent-color; }
+    &:hover { opacity: 0.8; }
+}
+
+
+.contact-content {
+  max-width: 600px; 
+  margin: 100px auto; 
+  padding: 50px;
+  text-align: center;
+  background-color: $card-bg;
+  border-radius: 4px;
+  border: 2px solid $accent-color;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.9);
+  
+  h1 { color: $accent-color; text-transform: uppercase; border-bottom: 2px solid $border-color; padding-bottom: 10px; }
+  p { color: #ddd; margin-bottom: 30px; }
+
+  .big-email {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1.4em;
+    color: $bg-color;
+    text-decoration: none;
+    padding: 15px 35px;
+    background-color: $accent-color;
+    border-radius: 4px;
+    font-weight: bold;
+    
+    &:hover {
+      background-color: lighten($accent-color, 10%);
+    }
+  }
+}

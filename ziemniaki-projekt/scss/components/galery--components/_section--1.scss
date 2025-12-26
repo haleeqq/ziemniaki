@@ -1,0 +1,16 @@
+@use "../../abstract/abstract" as *;
+
+.galery-component-section-1 {
+  @include flex-center;
+
+  div {
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    color: $color3;
+    img {
+      width: 100%;
+      max-height: 300px;
+    }
+  }
+}

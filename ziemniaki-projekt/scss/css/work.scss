@@ -1,0 +1,82 @@
+@use "../abstract/abstract" as *;
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: $bg-color;
+  background-image: $bg-image-url;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: $text-color;
+}
+
+.main-header {
+  background-color: rgba(0, 0, 0, 0.85); 
+  padding: 15px 30px; 
+  border-bottom: 3px solid $accent-color;
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.nav-links { display: flex; gap: 30px; }
+.nav-links a { 
+    color: white; text-decoration: none; font-weight: bold; letter-spacing: 1px; padding: 5px;
+    &:hover { color: $accent-color; }
+}
+.user-actions {
+    display: flex; gap: 15px;
+    .btn { text-decoration: none; padding: 8px 15px; font-size: 0.9em; font-weight: bold; border-radius: 4px; }
+    .register { background-color: $accent-color; color: $dark-text; border: 1px solid $accent-color; }
+    .login { background-color: transparent; color: $accent-color; border: 1px solid $accent-color; }
+    &:hover { opacity: 0.8; }
+}
+
+
+.work-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  text-align: center;
+  background-color: $card-bg;
+  border: 1px solid $border-color;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+  border-radius: 4px;
+
+  h1 { color: $accent-color; text-transform: uppercase; margin-bottom: 10px; }
+  .intro { color: $border-color; margin-bottom: 40px; border-bottom: 1px solid $border-color; padding-bottom: 20px;}
+}
+
+.work-list {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  flex-wrap: wrap; 
+  padding-top: 20px;
+
+  .work-item {
+    background-color: $bg-color;
+    border: 3px solid $accent-color;
+    border-radius: 4px;
+    padding: 25px;
+    flex: 0 0 30%; 
+    min-width: 280px;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    
+    &:hover {
+        background-color: lighten($bg-color, 5%); 
+    }
+
+    h2 {
+      color: $accent-color;
+      border-bottom: 1px solid $border-color;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+    p {
+        color: #ddd;
+    }
+  }
+}

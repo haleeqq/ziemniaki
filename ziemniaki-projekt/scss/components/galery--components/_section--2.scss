@@ -1,0 +1,13 @@
+@use "../../abstract/abstract" as *;
+
+.galery-component-section-2 {
+  @include flex-center;
+  &__right {
+    border: 1px solid $color2;
+    width: 550px;
+  }
+  &__left {
+    border: 1px solid $color2;
+    width: 550px;
+  }
+}
